@@ -1,0 +1,163 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f4f6f9;
+}
+
+header {
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* NAV */
+.nav {
+  background: #34495e;
+  padding: 10px;
+}
+
+.nav a {
+  color: #e0e6ed;
+  margin-right: 15px;
+  text-decoration: none;
+}
+
+.nav a:hover {
+  color: #fff;
+}
+
+/* MAIN */
+.page {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* CARD */
+header .btn:hover {
+  background: #c0392b;
+}
+
+.card {
+  flex: 1;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* INPUT */
+.input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* BUTTON */ 
+.btn {
+  padding: 10px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #2980b9;
+}
+
+/* DELETE BUTTON FIX */
+.delete-btn {
+  background: none;
+  border: none;
+  color: #d32f2f;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  text-decoration: underline;
+}
+
+/* LIST FIX */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+}
+
+li:hover {
+  background: #f1f5ff;
+}
+
+/* PRIORITY COLORS */
+.low { color: green; font-weight: bold; }
+.medium { color: orange; font-weight: bold; }
+.high { color: red; font-weight: bold; }
+
+/* ERROR */
+.error {
+  color: red;
+}
+
+/* LOGO */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.profile {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+
+/* ================== NEW BUTTON STYLES ================== */
+
+/* CREATE TICKET BUTTON */
+.btn-create {
+  padding: 10px 20px;
+  background: #2ecc71; /* light green */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.btn-create:hover {
+  background: #27ae60; /* darker green on hover */
+  transform: scale(1.05);
+}
+
+/* LOGOUT BUTTON */
+.btn-logout {
+  padding: 10px 20px;
+  background: #e74c3c; /* red */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.btn-logout:hover {
+  background: #c0392b; /* darker red on hover */
+  transform: scale(1.05);
+}

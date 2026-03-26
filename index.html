@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Help Desk</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+  <div class="logo">
+    <img src="mypic.jpg" class="profile">
+    <span>MiniHelpDesk</span>
+  </div>
+
+  <button class="btn">Logout</button>
+</header>
+
+<nav class="nav">
+  <a href="#">Dashboard</a>
+  <a href="#">Tickets</a>
+  <a href="#">New Ticket</a>
+</nav>
+
+<main class="page">
+
+  <!-- LEFT -->
+  <section class="card">
+    <h2>Tickets (<span id="ticket-count">5</span>)</h2>
+
+    <input type="text" id="search" placeholder="Search tickets..." class="input">
+
+<ul id="ticketList">
+  <li><strong>Login Issue</strong> - <span class="low">Low</span> <button class="delete-btn" onclick="deleteTicket(this)">Delete</button></li>
+  <li><strong>Payment Failed</strong> - <span class="high">High</span> <button class="delete-btn" onclick="deleteTicket(this)">Delete</button></li>
+  <li><strong>Page Not Loading</strong> - <span class="medium">Medium</span> <button class="delete-btn" onclick="deleteTicket(this)">Delete</button></li>
+  <li><strong>Password Reset</strong> - <span class="medium">Medium</span> <button class="delete-btn" onclick="deleteTicket(this)">Delete</button></li>
+  <li><strong>Bug in Form</strong> - <span class="high">High</span> <button class="delete-btn" onclick="deleteTicket(this)">Delete</button></li>
+</ul>
+  </section>
+
+  <!-- RIGHT -->
+  <section class="card">
+    <h2>Create Ticket</h2>
+
+    <label>Title</label>
+    <input type="text" id="title" class="input">
+
+    <label>Description</label>
+    <input type="text" id="desc" class="input">
+
+    <label>Priority</label>
+    <select id="priority" class="input">
+      <option>Low</option>
+      <option>Medium</option>
+      <option>High</option>
+    </select>
+
+    <button class="btn" onclick="addTicket()">Create Ticket</button>
+
+    <p id="error" class="error"></p>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
+ 
